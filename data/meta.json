@@ -1,21 +1,21 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-16T07:20:42-03:00",
+      "executado_em": "2026-12-16T16:36:29-03:00",
       "periodo": "2026-12-12 a 2026-12-16",
       "modo": "indexacao",
       "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 12,
-      "textos_integrais_baixados": 12,
-      "atos_extraidos": 7,
-      "novos": 0,
+      "diarios_candidatos": 13,
+      "textos_integrais_baixados": 13,
+      "atos_extraidos": 9,
+      "novos": 2,
       "atualizados": 0,
       "erros": [],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-16T07:20:46-03:00",
+      "executado_em": "2026-12-16T17:00:26-03:00",
       "periodo": "2026-12-14 a 2026-12-16",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -23,13 +23,13 @@
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-14 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-15 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-16 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
+        "leitura 2026-12-14 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-15 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-16 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-16T07:20:52-03:00",
+      "executado_em": "2026-12-16T17:00:32-03:00",
       "periodo": "2026-12-12 a 2026-12-16",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -40,7 +40,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-16T07:22:12-03:00",
+      "executado_em": "2026-12-16T17:02:03-03:00",
       "periodo": "2026-12-13 a 2026-12-16",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -50,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-16T07:22:12-03:00",
-  "total_atos": 394
+  "ultima_execucao": "2026-12-16T17:02:03-03:00",
+  "total_atos": 396
 }
