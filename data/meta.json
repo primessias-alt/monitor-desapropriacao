@@ -1,21 +1,24 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-22T01:19:14-03:00",
+      "executado_em": "2026-12-22T14:10:11-03:00",
       "periodo": "2026-12-18 a 2026-12-22",
       "modo": "indexacao",
-      "consultas_ok": 5,
+      "consultas_ok": 3,
       "consultas_total": 5,
-      "diarios_candidatos": 17,
-      "textos_integrais_baixados": 17,
-      "atos_extraidos": 11,
-      "novos": 0,
+      "diarios_candidatos": 16,
+      "textos_integrais_baixados": 16,
+      "atos_extraidos": 12,
+      "novos": 1,
       "atualizados": 3,
-      "erros": [],
+      "erros": [
+        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"servidão administrativa\" | \"servidao administrativa\") + decreto (offset 0)"
+      ],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-22T01:43:11-03:00",
+      "executado_em": "2026-12-22T14:10:16-03:00",
       "periodo": "2026-12-20 a 2026-12-22",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -23,13 +26,13 @@
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-20 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "leitura 2026-12-21 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "leitura 2026-12-22 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        "leitura 2026-12-20 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-21 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-22 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-22T01:43:19-03:00",
+      "executado_em": "2026-12-22T14:10:22-03:00",
       "periodo": "2026-12-18 a 2026-12-22",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -40,7 +43,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-22T01:44:37-03:00",
+      "executado_em": "2026-12-22T14:11:40-03:00",
       "periodo": "2026-12-19 a 2026-12-22",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -50,6 +53,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-22T01:44:37-03:00",
-  "total_atos": 411
+  "ultima_execucao": "2026-12-22T14:11:40-03:00",
+  "total_atos": 412
 }
